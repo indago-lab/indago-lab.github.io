@@ -201,3 +201,11 @@ carija2020cfd:
     journal: Nuclear Engineering and Technology
     year: 2020
     url: https://www.sciencedirect.com/science/article/pii/S1738573320300322
+
+crnkovic2026fast:
+    title: Fast algorithm for centralized multi-agent maze exploration
+    authors: [Bojan Crnković, Stefan Ivić, Mila Zovko]
+    journal: Mathematics
+    year: 2026
+    url: https://www.mdpi.com/2227-7390/14/19/3613
+    pdf: crnkovic2026fast.pdf
