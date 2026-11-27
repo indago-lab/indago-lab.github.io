@@ -38,5 +38,13 @@ PI in following projects:
  - [SMART GUARD](../../projects/smart_guard) Intelligent Systems for Prevention and Integrated Management of Environmental Risks in the Italian-Croatian Cross-Border Area (2026 - 2029)
  - [ARMAD](../../projects/armad) Actively Repositioned and Morphing Autonomous Drifters for sea surface flow reconstruction (2026 - 2029)
 
+
+Industry projects:
+ - [AventaTools](../../projects/aventatools) Development of computational tools for the subsea pipeline in-place FE analysis, with Aventa Adriatic (2026)
+ - The flow analysis due to rising of the submerged platform in a pool, with AITAC d.o.o. (2023)
+ - Weather Stand-by Software Development, with SAIPEM S.p.A. Croatian Branch (2015- 2016)
+ - Optimization of pipelaying laybarge and stinger configuration, with Saipem Mediterranean Services Llc. (2007 - 2009)
+ - Freespan Analysis Software, with Saipem Mediterranean Services Llc. (2006 - 2007)
+ 
 ## Publications
 {{< bibliography author="Stefan Ivić" >}}
