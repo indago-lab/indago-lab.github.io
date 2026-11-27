@@ -4,6 +4,9 @@ draft: false
 title: 'Indago Lab at IROS 2026'
 images: []
 featuredImage: "iros_2026.jpg"
+linkto:
+    - "projects/decor"
+    - "projects/ergobots"
 ---
 
 Indago Lab is taking part in IROS 2026, the IEEE/RSJ International Conference on Intelligent Robots and Systems, held this year in Pittsburgh, USA, from September 27 to October 1. IROS is one of the major international robotics conferences, bringing together researchers and industry to present advances across robot perception, planning, control, learning, multi-robot systems, and autonomous systems.
