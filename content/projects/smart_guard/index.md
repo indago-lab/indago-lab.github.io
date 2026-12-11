@@ -10,10 +10,11 @@ description: "Interreg Italy - Croatia"
 
 **Interreg Italy - Croatia project**
 
-<img src="smart_guard_logo.png" style="height: 150px; width:auto; margin:20px;">
+<img src="smart_guard_logo.png" style="height: 250px; width:auto; margin:20px;">
 <!-- <img src="smart_guard_logo.png" alt="Interreg Italy - Croatia, Project SMART GUARD" style="width: 70%;"> -->
 
-[Official SMART GUARD project web page](https://italy-croatia.eu/web/smartguard)
+&rarr; **[Official SMART GUARD project web page](https://www.italy-croatia.eu/web/smartguard)**
+
 
 SMART GUARD addresses two interconnected territorial challenges compromising climate resilience
 across the Italy-Croatia cooperation area: insufficient climate monitoring systems and fragmented
